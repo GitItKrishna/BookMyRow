@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BookMyRow.Api/BookMyRow.Api.csproj" />
+    <Project Path="src/BookMyRow.Application/BookMyRow.Application.csproj" />
+    <Project Path="src/BookMyRow.Domain/BookMyRow.Domain.csproj" />
+    <Project Path="src/BookMyRow.Infrastructure/BookMyRow.Infrastructure.csproj" />
+    <Project Path="src/BookMyRow.Web/BookMyRow.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BookMyRow.ArchTests/BookMyRow.ArchTests.csproj" />
+    <Project Path="tests/BookMyRow.IntegrationTests/BookMyRow.IntegrationTests.csproj" />
+    <Project Path="tests/BookMyRow.UnitTests/BookMyRow.UnitTests.csproj" />
+  </Folder>
+</Solution>
